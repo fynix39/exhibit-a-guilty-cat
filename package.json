@@ -1,0 +1,1 @@
+{"description":"Exhibit A: a guilty cat frozen on kitchen CCTV, paw still on the knocked-over coffee mug.","license":"MIT","main":"main.ts","name":"exhibit-a-guilty-cat","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
